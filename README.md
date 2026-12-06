@@ -1,5 +1,7 @@
 # 🛠️ SoporteTI-Agent
 
+[![CI](https://github.com/Edinson2499/SoporteTI-Agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Edinson2499/SoporteTI-Agent/actions/workflows/ci.yml)
+
 **Un asistente de soporte TI que convierte incidencias comunes en pasos claros y seguros.**
 
 **Versión actual: 1.4.0.** El chat responde en español sin tildes ni `ñ`,
