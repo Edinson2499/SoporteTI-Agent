@@ -78,7 +78,7 @@ confianza expresa relevancia heurística, no certeza de causa raíz.
 Requiere **Python 3.11 o superior** y Git.
 
 ```powershell
-git clone https://github.com/Edinson99/SoporteTI-Agent.git
+git clone https://github.com/Edinson2499/SoporteTI-Agent.git
 cd SoporteTI-Agent
 .\scripts\setup.ps1
 .\scripts\start.ps1

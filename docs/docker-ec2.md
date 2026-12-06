@@ -59,7 +59,7 @@ docker compose version
 ## Clonar, configurar secretos y arrancar
 
 ```bash
-git clone https://github.com/Edinson99/SoporteTI-Agent.git
+git clone https://github.com/Edinson2499/SoporteTI-Agent.git
 cd SoporteTI-Agent
 cp .env.example .env
 mkdir -p secrets .secrets
