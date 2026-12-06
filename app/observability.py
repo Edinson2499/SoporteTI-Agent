@@ -156,7 +156,7 @@ def scrub_sentry_event(event: dict[str, Any], _hint: dict[str, Any]) -> dict[str
                             }
                             filename = frame.get("filename")
                             if isinstance(filename, str):
-                                safe_frame["filename"] = PurePath(filename).name
+                                safe_frame["filename"] = PurePath(filename.replace("\\", "/")).name
                             safe_frames.append(safe_frame)
                         safe_value["stacktrace"] = {"frames": safe_frames}
                 safe_values.append(safe_value)
